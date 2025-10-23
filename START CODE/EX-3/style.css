@@ -1,0 +1,19 @@
+/* TODO */
+button {
+  background-color: #f48fb1;        /* light pink background */
+  border: 4px solid #ad1457;        /* darker pink border */
+  border-radius: 25px;              /* rounded corners */
+  color: white;                     /* white text */
+  padding: 15px 40px;               /* space inside the button */
+  font-size: 20px;                  /* larger text */
+  font-weight: bold;
+  cursor: pointer;                  /* pointer hand on hover */
+  transition: all 0.3s ease;        /* smooth color transition */
+  text-transform: uppercase;        /* make text uppercase */
+}
+
+/* Hover effect */
+button:hover {
+  background-color: #7b1fa2;        /* darker purple background */
+  border-color: #4a0072;            /* even darker purple border */
+}
